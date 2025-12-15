@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Servicios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .card-content p {
+            font-size: 0.95rem;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .precio {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2c5364;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 100%;
+            padding: 12px;
+            text-align: center;
+            background: #2c5364;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 500;
+            transition: background 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #203a43;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Catálogo de Servicios</h1>
+    <p>Soluciones profesionales en tecnología y diseño digital</p>
+</header>
+
+<section class="container">
+    <div class="catalogo">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1588702547923-7093a6c3ba33" alt="Reparación de PC">
+            <div class="card-content">
+                <h3>Reparación de Computadores</h3>
+                <p>Diagnóstico, mantenimiento y optimización de equipos de escritorio y portátiles.</p>
+                <div class="precio">Desde $80.000</div>
+                <a href="#" class="btn">Solicitar servicio</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Diseño web">
+            <div class="card-content">
+                <h3>Diseño de Páginas Web</h3>
+                <p>Sitios web modernos, responsivos y optimizados para negocios.</p>
+                <div class="precio">Desde $250.000</div>
+                <a href="#" class="btn">Ver planes</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284" alt="Soporte técnico">
+            <div class="card-content">
+                <h3>Soporte Técnico</h3>
+                <p>Asistencia remota y presencial para empresas y usuarios.</p>
+                <div class="precio">Desde $50.000</div>
+                <a href="#" class="btn">Contactar</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1605379399642-870262d3d051" alt="Branding digital">
+            <div class="card-content">
+                <h3>Branding Digital</h3>
+                <p>Diseño visual y presencia digital para tu marca.</p>
+                <div class="precio">Desde $150.000</div>
+                <a href="#" class="btn">Más información</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2025 • Tu Empresa | Todos los derechos reservados
+</footer>
+
+</body>
+</html>
